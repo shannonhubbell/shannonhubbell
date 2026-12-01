@@ -2,7 +2,7 @@
 
 @keyframes pulse-shadow {
     0% {
-        box-shadow: 0 0 0 0 var(--highlight-color);
+        box-shadow: 0 0 0 0 var(--text-color-heavy);
     }
 
     70% {
@@ -148,17 +148,12 @@
 
             img {
                 max-width: 100%;
-                filter: grayscale() brightness(0.75) contrast(0.75);
                 transition: all 1s;
             }
 
             &:hover {
                 transform: scale(1.01);
-                animation: pulse-shadow 1.2s infinite;
-
-                img {
-                    filter: grayscale(0) brightness(0.75) contrast(1);
-                }
+                animation: pulse-shadow 2s infinite;
             }
         }
     }
