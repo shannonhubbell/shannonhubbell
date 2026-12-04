@@ -107,7 +107,6 @@ const description =
 		</div>
 	</main>
 	<Footer />
-	<script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" />
 	<script>
 		import { actions, isInputError } from "astro:actions";
 
@@ -120,6 +119,7 @@ const description =
 			upload: actions.upload,
 		};
 
+		function initForms() {
 		for (const [id, action] of Object.entries(forms)) {
 			const form = document.getElementById(id) as HTMLFormElement | null;
 			if (!form) continue;
@@ -149,5 +149,34 @@ const description =
 				window.turnstile?.reset?.();
 			});
 		}
+		}
+
+		// Load Turnstile once and render explicitly on each page load; the
+		// implicit render only runs when api.js first loads, which breaks
+		// after ClientRouter navigations.
+		function renderTurnstile() {
+			const el = document.querySelector(".cf-turnstile") as HTMLElement | null;
+			// @ts-expect-error global injected by the Turnstile script
+			const ts = window.turnstile;
+			if (!el || !ts || el.childElementCount) return;
+			ts.render(el, { sitekey: el.dataset.sitekey });
+		}
+		function loadTurnstile() {
+			if (!document.querySelector(".cf-turnstile")) return;
+			// @ts-expect-error global injected by the Turnstile script
+			if (window.turnstile) return renderTurnstile();
+			if (document.getElementById("turnstile-api")) return;
+			const s = document.createElement("script");
+			s.id = "turnstile-api";
+			s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+			s.async = true;
+			s.onload = renderTurnstile;
+			document.head.appendChild(s);
+		}
+		document.addEventListener("astro:page-load", loadTurnstile);
+
+		// ClientRouter swaps the DOM without re-running bundled scripts,
+		// so bind the handlers on every page load.
+		document.addEventListener("astro:page-load", initForms);
 	</script>
 </Layout>

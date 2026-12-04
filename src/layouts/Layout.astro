@@ -55,6 +55,8 @@ const tabTitle = title ? title : "Shannon Hubbell";
 		<script>
 			import AOS from "aos";
 			AOS.init();
+			// Re-scan the swapped-in DOM after client-side navigations.
+			document.addEventListener("astro:page-load", () => AOS.refreshHard());
 		</script>
 	</body>
 </html>
