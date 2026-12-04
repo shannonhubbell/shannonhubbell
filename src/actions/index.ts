@@ -55,8 +55,6 @@ export const server = {
       }
 
       return { ok: true }
-
-      return { ok: true }
     },
   }),
   joinWaitlist: defineAction({
