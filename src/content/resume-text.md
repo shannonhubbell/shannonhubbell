@@ -29,7 +29,7 @@ Creative web developer, writer, and project manager with experience building web
 #### Freelance | Oakland, CA
 #### January 2018 to Present
 
-* Develop websites for clients such as Autodesk, Adobe, and Cisco, delivering customized digital experiences aligned with client requirements
+* Develop websites for clients such as Autodesk, Adobe, and Cisco, delivering customized digital experiences using frameworks and CMSs such as WordPress, Astro, Vue, Contentful, Emdash, and Sanity. 
 * Create animated videos for web assets, adding motion graphics that strengthen digital marketing and audience engagement
 * Develop responsive HTML emails for HubSpot and other CRMs, supporting consistent communication across devices and marketing platforms
 * Build web applications and experiences for live virtual events, enabling interactive digital engagement for remote audiences
@@ -82,6 +82,17 @@ service continuity
 
 * Supervise the website for a museum, archive, and educational nonprofit, maintaining accurate and accessible online content
 * Write social media posts that promote museum programming, educational initiatives, and organizational updates to online audiences
+
+### Editor in Chief and Film Critic
+#### Lewton Bus
+#### January 2016 to 2023
+
+* Founded and edited independent film criticism and news site
+* Wrote film reviews, news stories, and essays, including coverage of film festivals
+* Managed a team of 10 volunteer contributors
+* Managed technical side of the site, including WordPress theme and hosting
+* Co-hosted film discussion podcast 
+* Managed social media promotions for site
 
 ## Education
 
