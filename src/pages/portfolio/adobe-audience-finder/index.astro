@@ -4,6 +4,9 @@ import Layout from "../../../layouts/Layout.astro";
 import Footer from "../../../components/Footer.astro";
 import PortfolioBar from "../../../components/PortfolioBar.astro";
 import CtaButton from "../../../components/CtaButton.astro";
+import AdobeThumb1 from "../../../assets/portfolio-assets/adobe/audience-finder/thumb.webp";
+import AdobeThumb2 from "../../../assets/portfolio-assets/adobe/audience-finder/thumb-02.webp";
+import AdobeThumb3 from "../../../assets/portfolio-assets/adobe/audience-finder/thumb-03.webp";
 
 const title = "Shannon Hubbell's Portfolio - Adobe Audience Finder";
 const description =
@@ -23,19 +26,19 @@ const portfolioDescription =
 			<ul class="thumbs">
 				<li>
 					<img
-						src="/portfolio-assets/adobe/audience-finder/thumb.webp"
+						src={AdobeThumb1.src}
 						alt="Screenshot of Adobe Audience Finder"
 					/>
 				</li>
 				<li>
 					<img
-						src="/portfolio-assets/adobe/audience-finder/thumb-02.webp"
+						src={AdobeThumb2.src}
 						alt="Screenshot of Adobe Audience Finder"
 					/>
 				</li>
 				<li>
 					<img
-						src="/portfolio-assets/adobe/audience-finder/thumb-03.webp"
+						src={AdobeThumb3.src}
 						alt="Screenshot of Adobe Audience Finder"
 					/>
 				</li>

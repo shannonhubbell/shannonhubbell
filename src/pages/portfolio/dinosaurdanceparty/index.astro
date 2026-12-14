@@ -1,0 +1,91 @@
+---
+// src/pages/portfolio/salesforce-ipad/index.astro
+import Layout from "../../../layouts/Layout.astro";
+import Footer from "../../../components/Footer.astro";
+import PortfolioBar from "../../../components/PortfolioBar.astro";
+import { Image } from "astro:assets";
+
+import DdpScreenshot from "/src/assets/portfolio-assets/dinosaurdanceparty/screenshot.webp";
+
+const title = "Shannon Hubbell's Portfolio - Dinosaur Dance Party";
+const description =
+	"Consulting, design, development, hosting. H and-crafted, free range, organic web sites. No AI.";
+
+const portfolioTitle = "Dinosaur Dance Party";
+const portfolioDescription =
+	"Web design, development, hosting & consulting. Modern websites, remarkably human.";
+---
+
+<Layout title={title} description={description}>
+	<PortfolioBar title={portfolioTitle} description={portfolioDescription} />
+	<main>
+		<div class="layout">
+			<h1>Dinosaur Dance Party</h1>
+			<a href="https://dinosaurdanceparty.com/" target="_blank">
+				<Image
+					src={DdpScreenshot}
+					alt="Screenshot of the website dinosaurdanceparty.com"
+				/>
+			</a>
+			<p>
+				<a href="https://dinosaurdanceparty.com/" target="_blank">
+					This site is my own passion project.
+				</a>{" "}
+				I've been a huge fan of dinosaurs and paleontology since I was a
+				tot, and I have remained an enthusiastic layman. I may not be a
+				scientist, but I know a lot about the topic for someone who
+				isn't and I like writing about it. I was missing the glory days
+				of single-topic personal blogs, before the rise of social media,
+				so I decided to bring that back!
+			</p>
+
+			<p>
+				The result is{" "}
+				<a href="https://dinosaurdanceparty.com/" target="_blank">
+					Dinosaur Dance Party:
+				</a>{" "}
+				a good old fashioned weblog. I designed it, built it out in my
+				framework of choice{" "}
+				<a href="https://astro.build" target="_blank">
+					Astro
+				</a>
+				, and am the sole writer.
+			</p>
+
+			<p>
+				<a href="https://dinosaurdanceparty.com/" target="_blank">
+					Check it out!
+				</a>
+			</p>
+		</div>
+	</main>
+	<Footer />
+</Layout>
+
+<style>
+	main {
+		padding-bottom: 2rem;
+		.layout {
+			max-width: 800px;
+			h1 {
+				font-size: 3rem;
+				font-weight: normal;
+				color: var(--highlight-color);
+				margin: 2rem 0;
+			}
+			p {
+				font-size: 1.2rem;
+				line-height: 140%;
+				padding: 0 0;
+				margin: 2rem 0;
+				max-width: 600px;
+			}
+
+			img {
+				max-width: 600px;
+				height: auto;
+				border: 1px solid var(--highlight-color);
+			}
+		}
+	}
+</style>
